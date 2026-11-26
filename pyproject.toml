@@ -1,0 +1,28 @@
+[project]
+name = "rag-langchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Karim317", email = "karim.nasser317@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "deepagents",
+    "langchain-core>=1.8.0",
+    "langchain-openai>=1.8.0",
+    "langchain-text-splitters",
+    "langchain[openai]",
+    "numpy",
+    "pypdf>=7.1.0",
+    "python-dotenv",
+    "requests",
+    "streamlit",
+]
+
+[project.scripts]
+rag-langchain = "rag_langchain:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
